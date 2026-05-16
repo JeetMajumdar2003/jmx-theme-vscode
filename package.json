@@ -67,6 +67,7 @@
     "scripts": {
         "vscode:prepublish": "npm run compile",
         "compile": "echo 'No compilation needed for this extension' && exit 0",
+        "validate": "node scripts/validate-themes.js",
         "package": "vsce package",
         "publish": "vsce publish"
     },

@@ -1,0 +1,76 @@
+{
+    "name": "jmx-theme-vscode",
+    "displayName": "JMX Theme",
+    "publisher": "JeetMajumdar2003",
+    "version": "0.0.1",
+    "description": "A collection of modern VS Code color themes with dark, midnight, light, and midday variants.",
+    "author": {
+        "name": "Jeet Majumdar",
+        "email": "bonimajumdar2003@gmail.com",
+        "url": "https://jeetmajumdar2003.github.io/"
+    },
+    "homepage": "https://github.com/JeetMajumdar2003/jmx-theme-vscode/blob/main/README.md",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/JeetMajumdar2003/jmx-theme-vscode.git"
+    },
+    "bugs": {
+        "url": "https://github.com/JeetMajumdar2003/jmx-theme-vscode/issues",
+        "email": "bonimajumdar2003@gmail.com"
+    },
+    "icon": "assets/jmx-icon.png",
+    "galleryBanner": {
+        "color": "#88c0d0",
+        "theme": "dark"
+    },
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "dark",
+        "light",
+        "midnight",
+        "color-theme",
+        "cursor",
+        "modern",
+        "vibrant"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "JMX Dark",
+                "uiTheme": "vs-dark",
+                "path": "themes/jmx-dark-theme.json"
+            },
+            {
+                "label": "JMX Dark Midnight",
+                "uiTheme": "vs-dark",
+                "path": "themes/jmx-dark-midnight-theme.json"
+            },
+            {
+                "label": "JMX Light",
+                "uiTheme": "vs",
+                "path": "themes/jmx-light-theme.json"
+            },
+            {
+                "label": "JMX Light Midday",
+                "uiTheme": "vs",
+                "path": "themes/jmx-light-midday-theme.json"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "echo 'No compilation needed for this extension' && exit 0",
+        "package": "vsce package",
+        "publish": "vsce publish"
+    },
+    "devDependencies": {
+        "@vscode/vsce": "^3.6.2"
+    }
+}

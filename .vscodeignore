@@ -1,0 +1,15 @@
+.vscode/**
+.vscode-test/**
+.vscode-test-web/**
+.github/**
+.git/**
+node_modules/**
+scripts/**
+**/*.map
+**/*.ts
+**/*.log
+.gitignore
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+vsc-extension-quickstart.md
